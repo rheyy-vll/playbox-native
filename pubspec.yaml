@@ -1,0 +1,13 @@
+name: playbox_native
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
